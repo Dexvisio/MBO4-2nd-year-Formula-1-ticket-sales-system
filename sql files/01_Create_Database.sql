@@ -1,0 +1,11 @@
+USE master;
+GO
+
+IF DB_ID('F1_Tickets4U') IS NOT NULL
+BEGIN
+    DROP DATABASE F1_Tickets4U;
+END
+GO
+
+CREATE DATABASE F1_Tickets4U;
+GO
